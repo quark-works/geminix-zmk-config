@@ -1,0 +1,35 @@
+# Copyright (c) 2026 Brandon Beltran
+# SPDX-License-Identifier: MIT
+
+if BOARD_GEMINIX_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "GeminiX"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif # left
+
+if BOARD_GEMINIX_LEFT || BOARD_GEMINIX_RIGHT
+
+config UART_0_INTERRUPT_DRIVEN
+    depends on !ZMK_SPLIT_WIRED_UART_MODE_ASYNC
+
+config BOARD
+    default "geminix"
+
+config ZMK_SPLIT
+    default y
+
+config BT_CTLR
+    default BT
+
+if USB_DEVICE_STACK
+
+config USB_NRFX
+    default y
+
+endif # USB
+
+endif

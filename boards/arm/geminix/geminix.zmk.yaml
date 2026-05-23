@@ -1,0 +1,15 @@
+file_format: "1"
+id: geminix
+name: geminix
+type: board
+arch: arm
+outputs:
+  - usb
+  - ble
+url: https://quark.works/
+features:
+  - keys
+  - studio
+siblings:
+  - geminix_left
+  - geminix_right

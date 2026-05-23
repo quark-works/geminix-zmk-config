@@ -1,0 +1,10 @@
+# Copyright (c) 2026 Brandon Beltran
+# SPDX-License-Identifier: MIT
+
+config BOARD_GEMINIX_LEFT
+    bool "geminix_left"
+    depends on SOC_NRF52840_QIAA
+
+config BOARD_GEMINIX_RIGHT
+    bool "geminix_right"
+    depends on SOC_NRF52840_QIAA
