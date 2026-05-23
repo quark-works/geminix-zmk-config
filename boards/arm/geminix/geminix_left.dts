@@ -7,18 +7,14 @@
 #include "geminix.dtsi"
 #include "geminix_left_pinctrl.dtsi"
 
-/ {
-
-    &uart0 {
-        status = "okay";
-        compatible = "nordic,nrf-uarte";
-        current-speed = <921600>;
-        pinctrl-0 = <&uart0_default>;
-        pinctrl-1 = <&uart0_sleep>;
-        pinctrl-names = "default", "sleep";
-    };
-
-}
+&uart0 {
+    status = "okay";
+    compatible = "nordic,nrf-uarte";
+    current-speed = <921600>;
+    pinctrl-0 = <&uart0_default>;
+    pinctrl-1 = <&uart0_sleep>;
+    pinctrl-names = "default", "sleep";
+};
 
 &kscan0 {
     row-gpios
