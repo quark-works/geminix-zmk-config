@@ -16,7 +16,7 @@
     pinctrl-names = "default", "sleep";
 };
 
-&default_transform {
+&default_iso_transform {
 	col-offset = <8>;
 };
 
